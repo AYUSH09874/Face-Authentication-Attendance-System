@@ -1,0 +1,21 @@
+
+# Face Authentication Attendance System
+# Simplified dependencies - Windows friendly, no compilation required
+
+# Core computer vision
+opencv-python>=4.8.0
+
+# Web interface
+streamlit>=1.35.0
+
+# Data processing
+numpy>=1.26.0
+pandas>=2.1.0
+
+# Image handling
+pillow>=10.0.0
+
+# Optional utilities
+imutils>=0.5.4
+
+mediapipe>=0.10
